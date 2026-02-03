@@ -5,15 +5,28 @@
   border-color: #66f2ee;   
 }
 #home {
-  background-color: #3887BE;
+  background-image: url("./wave-haikei.svg");
+  
+}
+.container{
+ 
+  /* background-color: ; */
 }
 
 #menu ul li a:hover{
   color: #0dcaf0;
 }
+#title-header{
+  height: 400px;
+  width: 100%;
+}
 
 #contact {
   background-color: #0F2854;
+}
+#about-template img:hover{
+  transform: scale(01.02);
+  box-shadow: 0px 50px 55px rgba(25, 208, 221, 0.15);
 }
 
 .skill-card {
@@ -29,7 +42,7 @@
   transform: translateY(-10px);
   box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
   background-color: #3887BE;
-  color: #000;
+  color: #ebeae9;
 
 }
 
