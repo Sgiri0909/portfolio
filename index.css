@@ -1,0 +1,78 @@
+.btn-card:hover{
+ transform: translate(-12px);
+  transform: scale(1.1);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+  border-color: #66f2ee;   
+}
+#home {
+  background-color: #3887BE;
+}
+
+#menu ul li a:hover{
+  color: #0dcaf0;
+}
+
+#contact {
+  background-color: #0F2854;
+}
+
+.skill-card {
+  cursor: pointer;
+  border: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  background-color: #ffffff;
+}
+
+/* Hover Effect */
+.skill-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+  background-color: #3887BE;
+  color: #000;
+
+}
+
+.skill-card {
+  border-radius: 12px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.skill-card:hover {
+  border: 2px solid #0dcaf0;
+  /* border: 1px solid red; */
+}
+
+/* Project Card Styling */
+.project-card {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 15px;
+  transition: all 0.35s ease;
+  cursor: pointer;
+  background-color: #f8fdff;
+}
+
+/* Hover Effect */
+.project-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 18px 35px rgba(0, 0, 0, 0.15);
+  border-color: #66f2ee;
+}
+
+/* Title Styling */
+.project-card .card-title {
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+/* Button Hover Enhancement */
+.project-card .btn {
+  transition: all 0.3s ease;
+}
+
+.project-card .btn:hover {
+  background-color: #66f2ee;
+  color: #000;
+  border-color: #66f2ee;
+}
